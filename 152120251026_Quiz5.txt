@@ -1,0 +1,3 @@
+Number: [152120251026]
+Sensor Index Used in the Process: [26]
+First Temperature: [59.00] -> New Temperature: [85.00]
